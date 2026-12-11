@@ -1,0 +1,168 @@
+{
+  "calibration": "../lab_01/results/calibration.yml",
+  "calibration_size": [
+    1080,
+    1920
+  ],
+  "height_m": 0.93,
+  "canny": [
+    40,
+    160
+  ],
+  "sampling_step": 3,
+  "ruler_pitch_still_deg": 27.59863895487555,
+  "measurement": {
+    "marker_px": [
+      476,
+      173
+    ],
+    "frame": 120,
+    "estimated_m": 2.3188940486669463,
+    "tape_m": 2.25,
+    "signed_error_m": 0.06889404866694626,
+    "absolute_error_m": 0.06889404866694626,
+    "relative_error_percent": 3.061957718530945
+  },
+  "still": {
+    "file": "videos/still.avi",
+    "fps": 30.0,
+    "duration_s": 12.1,
+    "source_size": [
+      3840,
+      2160
+    ],
+    "image_size": [
+      960,
+      540
+    ],
+    "frames": 363,
+    "sampled_frames": 121,
+    "detected_frames": 121,
+    "selected_frame": {
+      "frame": 120,
+      "time_s": 4.0,
+      "lines": 24,
+      "inliers": 17,
+      "u_px": 474.8624572275422,
+      "v_px": -228.55668937448436,
+      "pitch_deg": 27.57482409284053,
+      "horizontal_deg": -0.26853691964307536
+    },
+    "rotation_clockwise_deg": 90,
+    "rotation_assumed": true,
+    "camera_matrix": [
+      [
+        950.0191457610825,
+        0.0,
+        479.3150903044163
+      ],
+      [
+        0.0,
+        952.413945122846,
+        268.820540926521
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "variation": {
+      "u_px": {
+        "median": 476.30569345978165,
+        "std": 9.626849139206671,
+        "percentile_05": 465.87707863948293,
+        "percentile_95": 498.7301065446822
+      },
+      "v_px": {
+        "median": -229.06062964848132,
+        "std": 10.080298093353544,
+        "percentile_05": -249.09016072512836,
+        "percentile_95": -214.11085966434146
+      },
+      "pitch_deg": {
+        "median": 27.59863895487555,
+        "std": 0.4749566540480631,
+        "percentile_05": 26.887761487991718,
+        "percentile_95": 28.536790384541064
+      },
+      "horizontal_deg": {
+        "median": -0.18149651206193965,
+        "std": 0.580539653369016,
+        "percentile_05": -0.8103942040522196,
+        "percentile_95": 1.1707592101639164
+      }
+    }
+  },
+  "move": {
+    "file": "videos/move.avi",
+    "fps": 30.0,
+    "duration_s": 10.366666666666667,
+    "source_size": [
+      3840,
+      2160
+    ],
+    "image_size": [
+      960,
+      540
+    ],
+    "frames": 311,
+    "sampled_frames": 104,
+    "detected_frames": 104,
+    "selected_frame": {
+      "frame": 162,
+      "time_s": 5.4,
+      "lines": 24,
+      "inliers": 15,
+      "u_px": 484.50358559665295,
+      "v_px": -191.8623084149994,
+      "pitch_deg": 25.813065017245673,
+      "horizontal_deg": 0.3129157216925053
+    },
+    "rotation_clockwise_deg": 90,
+    "rotation_assumed": true,
+    "camera_matrix": [
+      [
+        950.0191457610825,
+        0.0,
+        479.3150903044163
+      ],
+      [
+        0.0,
+        952.413945122846,
+        268.820540926521
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "variation": {
+      "u_px": {
+        "median": 483.76667350244486,
+        "std": 9.353556552819063,
+        "percentile_05": 468.61725137117764,
+        "percentile_95": 496.5986237206123
+      },
+      "v_px": {
+        "median": -196.01253700611136,
+        "std": 28.0162821352041,
+        "percentile_05": -246.97231583266907,
+        "percentile_95": -161.01505062905403
+      },
+      "pitch_deg": {
+        "median": 26.01502962550176,
+        "std": 1.3504762257115788,
+        "percentile_05": 24.290212934618783,
+        "percentile_95": 28.438359167613793
+      },
+      "horizontal_deg": {
+        "median": 0.26847359793716397,
+        "std": 0.5640733348876884,
+        "percentile_05": -0.6451608017130397,
+        "percentile_95": 1.042257183621158
+      }
+    }
+  }
+}

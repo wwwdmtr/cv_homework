@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.[Mm][Oo][Vv]
+*.[Mm][Pp]4
+*.[Mm]4[Vv]
+*.[Mm][Kk][Vv]
+*.[Aa][Vv][Ii]
+data/

@@ -1,0 +1,34 @@
+{
+  "file": "results/tram/source_preview_5s.jpg",
+  "calibration": "results/tram/leftImage_preview.yml",
+  "frame": null,
+  "time_s": 5.0,
+  "source_size": [
+    320,
+    190
+  ],
+  "image_size": [
+    320,
+    190
+  ],
+  "lines": 24,
+  "inliers": 10,
+  "point_px": [
+    156.782060764045,
+    23.51769943437313
+  ],
+  "reference_px": [
+    157.26698887250387,
+    28.384239812000104
+  ],
+  "pitch_deg": {
+    "detected": 6.038702611747465,
+    "calibrated": 5.6722821717951595,
+    "error": 0.36642043995230544
+  },
+  "horizontal_deg": {
+    "detected": -0.03689623307685491,
+    "calibrated": 2.9626168805065036e-13,
+    "error": -0.036896233077151175
+  }
+}
