@@ -1,0 +1,110 @@
+{
+  "frames": 324,
+  "empty_frames": 0,
+  "boxes": 27105,
+  "mean_boxes": 83.657407,
+  "classes": [
+    {
+      "class": "orange",
+      "mean_pct": 85.062093,
+      "boxes": 23065,
+      "top3_frames": 324,
+      "sole_leader_frames": 324
+    },
+    {
+      "class": "banana",
+      "mean_pct": 12.370531,
+      "boxes": 3345,
+      "top3_frames": 319,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "dining table",
+      "mean_pct": 1.136711,
+      "boxes": 306,
+      "top3_frames": 142,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "bowl",
+      "mean_pct": 0.960037,
+      "boxes": 264,
+      "top3_frames": 133,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "bottle",
+      "mean_pct": 0.338012,
+      "boxes": 88,
+      "top3_frames": 40,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "bench",
+      "mean_pct": 0.041318,
+      "boxes": 11,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "apple",
+      "mean_pct": 0.034104,
+      "boxes": 9,
+      "top3_frames": 2,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "cup",
+      "mean_pct": 0.027922,
+      "boxes": 8,
+      "top3_frames": 1,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "umbrella",
+      "mean_pct": 0.016335,
+      "boxes": 5,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "carrot",
+      "mean_pct": 0.012936,
+      "boxes": 4,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    }
+  ],
+  "orange_min_pct": 65.789474,
+  "orange_max_pct": 96.73913,
+  "min_leader_gap_pp": 35.526316,
+  "check": {
+    "min_confidence": 0.25,
+    "boxes": 1638,
+    "below_cutoff_pct": 93.956835,
+    "mean_orange_per_frame": 4.947531,
+    "frames_without_orange": 10
+  },
+  "video": "packet.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "duration_s": 10.8,
+  "model": "yolo11s.pt",
+  "confidence": 0.01,
+  "example": {
+    "frame": 152,
+    "time_s": 5.066667,
+    "boxes": 88,
+    "class_1": "orange",
+    "pct_1": 87.5,
+    "class_2": "banana",
+    "pct_2": 10.227273,
+    "class_3": "dining table",
+    "pct_3": 1.136364,
+    "orange": 77,
+    "orange_pct": 87.5,
+    "boxes_ge025": 5,
+    "orange_ge025": 5
+  }
+}

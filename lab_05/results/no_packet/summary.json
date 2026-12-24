@@ -1,0 +1,131 @@
+{
+  "frames": 483,
+  "empty_frames": 0,
+  "boxes": 8096,
+  "mean_boxes": 16.761905,
+  "classes": [
+    {
+      "class": "orange",
+      "mean_pct": 87.298642,
+      "boxes": 7045,
+      "top3_frames": 483,
+      "sole_leader_frames": 483
+    },
+    {
+      "class": "dining table",
+      "mean_pct": 6.531597,
+      "boxes": 534,
+      "top3_frames": 446,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "tv",
+      "mean_pct": 2.238701,
+      "boxes": 185,
+      "top3_frames": 142,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "bowl",
+      "mean_pct": 1.700059,
+      "boxes": 143,
+      "top3_frames": 129,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "car",
+      "mean_pct": 1.196446,
+      "boxes": 98,
+      "top3_frames": 84,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "cup",
+      "mean_pct": 0.631549,
+      "boxes": 55,
+      "top3_frames": 21,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "person",
+      "mean_pct": 0.224035,
+      "boxes": 20,
+      "top3_frames": 7,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "banana",
+      "mean_pct": 0.067258,
+      "boxes": 6,
+      "top3_frames": 1,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "bench",
+      "mean_pct": 0.04378,
+      "boxes": 4,
+      "top3_frames": 3,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "parking meter",
+      "mean_pct": 0.032751,
+      "boxes": 3,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "truck",
+      "mean_pct": 0.012179,
+      "boxes": 1,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "traffic light",
+      "mean_pct": 0.011502,
+      "boxes": 1,
+      "top3_frames": 1,
+      "sole_leader_frames": 0
+    },
+    {
+      "class": "chair",
+      "mean_pct": 0.011502,
+      "boxes": 1,
+      "top3_frames": 0,
+      "sole_leader_frames": 0
+    }
+  ],
+  "orange_min_pct": 73.684211,
+  "orange_max_pct": 100.0,
+  "min_leader_gap_pp": 61.111111,
+  "check": {
+    "min_confidence": 0.25,
+    "boxes": 6340,
+    "below_cutoff_pct": 21.689723,
+    "mean_orange_per_frame": 13.126294,
+    "frames_without_orange": 0
+  },
+  "video": "no_packet.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "duration_s": 16.1,
+  "model": "yolo11s.pt",
+  "confidence": 0.01,
+  "example": {
+    "frame": 292,
+    "time_s": 9.733333,
+    "boxes": 16,
+    "class_1": "orange",
+    "pct_1": 87.5,
+    "class_2": "dining table",
+    "pct_2": 6.25,
+    "class_3": "tv",
+    "pct_3": 6.25,
+    "orange": 14,
+    "orange_pct": 87.5,
+    "boxes_ge025": 13,
+    "orange_ge025": 13
+  }
+}
